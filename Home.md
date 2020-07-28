@@ -4,7 +4,7 @@
 
 <h1 align="center">nodexer</h1>
 
-<p align="center">A browser file directory lister script written in Node.</p>
+<p align="center">Browse directory trees and view files in the browser.</p>
 
 <h1 align="center">Table of Contents</h1>
 
