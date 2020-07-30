@@ -66,7 +66,11 @@ Here you'll find a list of the various options that can be used to customize the
 
 * ***options*.style** `{Object}`<br><br>Styling options. These options can be changed by the client by opening the settings menu (top right corner).
 
-    * ***options*.style.themes** `'String'` or `[Boolean]`<br><br>Can be set to a path containing `.css` files. Every .css in the set folder will be treated as a separate theme.<br><br>**Default:** `false`
+    * ***options*.style.themes** `{Object}` or `[Boolean]`<br><br>**Default:** `false`
+
+        * ***options*.style.themes.path** `'String'`<br><br>Can be set to a path containing `.css` files. Every .css in the set folder will be treated as a separate theme.<br><br>
+
+        * ***options*.style.themes.default** `'String'`<br><br>Optional. A theme that will be used as default for any new clients. Takes a filename without the `.css` extension.<br><br>
 
     * ***options*.style.compact** `[Boolean]`<br><br>Enables a more compact and centered style.<br><br>**Default:** `false`
 
