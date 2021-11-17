@@ -35,7 +35,7 @@ Here you'll find a list of the various options that can be used to customize the
 
     * ***options*.sorting.ascending** `[Integer]`<br><br>Sorting order. `1` = Ascending, `0` = Descending.<br><br>**Default:** `1`
 
-* ***options*.gallery** `{Object}`<br><br>Gallery settings. This will open a interactable gallery when images and videos are opened.
+* ***options*.gallery** `{Object}`<br><br>Gallery settings. This will open an interactable gallery when images and videos are opened.
 
     * ***options*.gallery.enabled** `[Boolean]`<br><br>**Default:** `true`
 
