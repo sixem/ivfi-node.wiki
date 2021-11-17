@@ -14,6 +14,11 @@ Here you'll find a list of the various options that can be used to customize the
 
     * ***options*.authentication.users** `{Object}`<br><br>An object containing users. Example: `{ 'user1' : 'pass1', 'user2' : 'pass2' }`
 
+* ***options*.readme** `{Object}`<br><br>An object containing readme options.
+    * ***options*.readme.enabled** `[Boolean]`<br><br>Whether `README.md` files should be parsed and displayed as a notice above the list of files.<br><br>**Default:** `true`
+
+    * ***options*.readme.hidden** `[Boolean]`<br><br>Hides the `README.md` file from the list of files.<br><br>**Default:** `false`
+
 * ***options*.format** `{Object}`<br><br>An object containing different formatting options.
 
     * ***options*.format.sizes** `<Array>`<br><br>**Default:** `[' B', ' kB', ' MB', ' GB', ' TB']`
